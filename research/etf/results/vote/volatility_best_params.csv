@@ -1,0 +1,2 @@
+hv_z_buy,hv_z_sell,ma_period,rebalance_days,take_profit,volatility_period
+-1.0,1.0,15,30,0.2,20

@@ -1,0 +1,2 @@
+long_ma,long_threshold,rebalance_days,short_ma,short_threshold,take_profit
+40,0.002,10,10,-0.01,0.1

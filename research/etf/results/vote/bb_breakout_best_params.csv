@@ -1,0 +1,2 @@
+bb_period,bb_std,ma_period,rebalance_days,take_profit
+15,2,30,5,0.25

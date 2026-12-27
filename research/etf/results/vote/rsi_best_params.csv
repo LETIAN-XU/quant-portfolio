@@ -1,0 +1,2 @@
+buy_threshold,ma_period,rebalance_days,rsi_period,sell_threshold,take_profit
+0.35,20,20,12,0.55,0.25

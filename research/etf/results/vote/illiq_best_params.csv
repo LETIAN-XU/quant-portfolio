@@ -1,0 +1,2 @@
+buy_percentile,illiq_period,rebalance_days,sell_percentile,take_profit
+25,20,20,80,0.2

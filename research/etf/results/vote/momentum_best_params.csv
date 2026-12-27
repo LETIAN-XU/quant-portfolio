@@ -1,0 +1,2 @@
+ma_period,momentum_period,rebalance_days,take_profit
+60,60,10,0.15
